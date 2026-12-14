@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SanFit - your AI fitness coach</title>
+<meta name="description" content="Free Android fitness app: a weekly workout and meal plan made for you, food photo tracking, water and sleep reminders. Uses your own free Gemini key.">
+<style>
+  :root { --g: #2E7D32; --g2: #E8F5E9; --ink: #1b1f1c; --muted: #5d6660; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: #fafcfa; }
+  main { max-width: 640px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 2.1rem; margin: 0 0 4px; color: var(--g); }
+  h2 { font-size: 1.25rem; margin: 40px 0 12px; }
+  .lead { font-size: 1.15rem; color: var(--muted); margin: 0 0 24px; }
+  .btn { display: block; text-align: center; background: var(--g); color: #fff; text-decoration: none; font-weight: 600; font-size: 1.15rem; padding: 16px; border-radius: 14px; }
+  .btn:active { opacity: .85; }
+  .small { font-size: .9rem; color: var(--muted); text-align: center; margin-top: 8px; }
+  ul.feat { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+  ul.feat li { background: #fff; border: 1px solid #e3ebe4; border-radius: 12px; padding: 12px 14px; }
+  ol { padding-left: 22px; } ol li { margin-bottom: 10px; }
+  .note { background: var(--g2); border-radius: 12px; padding: 14px 16px; }
+  a { color: var(--g); }
+  footer { margin-top: 48px; font-size: .85rem; color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <h1>SanFit</h1>
+  <p class="lead">A fitness coach in your pocket. Answer a few questions and AI makes your weekly workout and meal plan, then helps you stick to it every day.</p>
+
+  <a class="btn" href="https://github.com/andychris/sanfit/releases/latest/download/SanFit.apk">Download for Android</a>
+  <p class="small">Free · Android 8 or newer · about 55 MB</p>
+
+  <h2>What it does</h2>
+  <ul class="feat">
+    <li>🏋️ <b>Your own workout plan</b> for the days, time and equipment you have (gym or home), with sets, reps and rest. Tick sets off as you go.</li>
+    <li>🍛 <b>Meal plan and targets</b>: calories, protein and water worked out for your body and goal. Indian home food by default.</li>
+    <li>📸 <b>Snap your plate</b>: AI names each dish with grams, calories and protein. Untick what you didn't eat and add it to your day.</li>
+    <li>💧 <b>Reminders</b> for water, meals, workout and bedtime, on a timeline for your day.</li>
+    <li>📈 <b>New plan every week</b> based on how last week actually went. Ask for changes like "no gym on Friday" or "my knee hurts".</li>
+    <li>⌚ Reads steps, sleep and workouts from your watch through Health Connect (optional).</li>
+    <li>🔒 Your data stays on your phone. No account, no ads.</li>
+  </ul>
+
+  <h2>Install (2 minutes)</h2>
+  <ol>
+    <li>Tap <b>Download for Android</b> above and open the file when it's done.</li>
+    <li>If Android asks, tap <b>Settings</b> → turn on <b>Allow from this source</b> → go back and tap <b>Install</b>.</li>
+    <li>If Play Protect says the app is unknown, tap <b>More details</b> → <b>Install anyway</b>. This is normal for apps that are not on the Play Store.</li>
+    <li>Open SanFit and answer the setup questions.</li>
+  </ol>
+
+  <h2>Turn on the AI coach (free)</h2>
+  <p>SanFit uses Google's Gemini AI with <b>your own free key</b>, so there's nothing to pay.</p>
+  <ol>
+    <li>Open <a href="https://aistudio.google.com/apikey">aistudio.google.com/apikey</a> and sign in with your Google account.</li>
+    <li>Tap <b>Create API key</b> and copy it (it starts with <code>AIza</code>).</li>
+    <li>Paste it into SanFit when it asks after setup, or later from <b>Me → AI coach</b>.</li>
+  </ol>
+  <p class="note">SanFit then makes your first week's plan straight away. The key stays on your phone. The free Gemini tier is plenty for daily use.</p>
+
+  <h2>Updating</h2>
+  <p>Download again from this page and install over the old app. Your data stays.</p>
+
+  <footer>SanFit is a personal project, not medical advice. If you have a health condition, check with your doctor before hard training.</footer>
+</main>
+</body>
+</html>
